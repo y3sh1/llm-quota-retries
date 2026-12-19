@@ -1,0 +1,17 @@
+load,prompt,policy,correct_timely_pct,tokens_per_correct_timely
+steady,original,jitter,46.90,762.6
+steady,original,budget,45.31,648.1
+steady,original,bulkhead,48.45,547.3
+steady,original,coordinator,47.66,558.1
+steady,compact,jitter,38.58,654.0
+steady,compact,budget,38.58,447.5
+steady,compact,bulkhead,38.58,379.5
+steady,compact,coordinator,38.58,379.5
+burst,original,jitter,28.78,734.3
+burst,original,budget,32.10,578.1
+burst,original,bulkhead,34.46,542.4
+burst,original,coordinator,35.83,604.5
+burst,compact,jitter,32.34,564.5
+burst,compact,budget,35.88,417.6
+burst,compact,bulkhead,39.13,366.9
+burst,compact,coordinator,40.00,372.2

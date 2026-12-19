@@ -1,0 +1,26 @@
+{
+  "llm_local": {
+    "originalFileSha256": "f1fcb61079f893ff58c3481e7a21a00492a82917b25909cb0ed15a27b2d33b8b",
+    "originalProtocolSha256": "82e7791b88066b0855288f7b140be9789fbbb6c2568502eeeff1bded630a0353",
+    "publicFileSha256": "0e0a535f8de56914d08fb720c53ac6a15a6e71142e2dd73b4a86b34c6d6bfad2",
+    "publicProtocolSha256": "84e65c183fbb3542f0581482362a934a0a4f60e6ee64ffa2566cc4174ff97dc6"
+  },
+  "llm_cap_pilot_v2": {
+    "originalFileSha256": "9ae0766f865bc5fe571626e49f17f4bf15b9c94a02920b3854b56e792383e29b",
+    "originalProtocolSha256": "f6b203cab91698f5cdc0679a6022883f57a67909c13b92f7e96020e236ec0925",
+    "publicFileSha256": "2af66189b328300c9da514957062d4c9ff725b18d491df1e3e161efd18982169",
+    "publicProtocolSha256": "9e98c5dce413991580994d3b23bb238471392bfba1eda953acdf243f8a946071"
+  },
+  "llm_integration": {
+    "originalFileSha256": "1b19a8a5bbc24d8b1743f6b85cd09955ad8aad89878efba94bb3f956645b8abf",
+    "originalProtocolSha256": "5aa403413e192f3ed3810171e7439319b1e085b9f49591137d66385ad63bac4f",
+    "publicFileSha256": "807818735459be68981dec5a01cdacb416350865296f34f8a07089f2c39780bb",
+    "publicProtocolSha256": "74d209e9623113018dd295bc40824766ca20220652c22bd4b06d3af3320f443e"
+  },
+  "llm_cap_pilot": {
+    "originalFileSha256": "36415b8c7013e037891415af76667b957300dc5441db88878c0b649e9eb05b9d",
+    "originalProtocolSha256": "8697d35977262fb01ea36fbf4e31805c0e9e7b4cdfb29fb5f89893b5198d9689",
+    "publicFileSha256": "c4f0845cf727f7e45452e6fcdf4b777790e0424be09dab03af152fe4e26306e1",
+    "publicProtocolSha256": "740f2ec8da5602440be56f295ba3027ef5fc09b955e37ed9f44d301a55bd72a8"
+  }
+}

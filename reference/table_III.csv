@@ -1,0 +1,5 @@
+load,prompt,delta_correct_pp,lower95_pp,upper95_pp,delta_tokens_per_offered,lower95_tokens,upper95_tokens
+steady,original,-0.79,-2.83,1.25,+0.0,0.0,0.0
+steady,compact,+0.00,0.00,0.00,+0.0,0.0,0.0
+burst,original,+1.38,-2.36,5.11,+26.4,18.0,34.8
+burst,compact,+0.88,-1.38,3.13,+5.1,-5.7,16.0

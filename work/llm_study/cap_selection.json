@@ -1,0 +1,12 @@
+{
+  "selectedCap": 2,
+  "selectedBeforeMain": true,
+  "pilot": "outputs/llm_cap_pilot_v2_results.json",
+  "criterion": "Smallest tested cap achieving the largest sum of correct-timely counts across both prompt forms on separate pilot seed. Not an optimality claim.",
+  "counts": {
+    "1": 13,
+    "2": 14,
+    "4": 14
+  },
+  "otherConfigsUnchanged": true
+}

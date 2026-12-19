@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this software and experimental dataset if you use it in your research."
+type: software
+title: "Retry Coordination and Prompt Length Under Shared LLM API Quotas"
+authors:
+  - family-names: Ashimbek
+    given-names: Yerniyaz
+  - family-names: Malikuly
+    given-names: Abylaikhan
+version: "1.0.0"
+repository-code: "https://github.com/y3sh1/llm-quota-retries"
+keywords:
+  - large language models
+  - shared quotas
+  - retries
+  - prompt length
+  - token accounting

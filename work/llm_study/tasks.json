@@ -1,0 +1,1051 @@
+{
+  "schemaVersion": 1,
+  "model": "Qwen2.5-3B-Instruct Q4_K_M",
+  "seed": 2026120710,
+  "qualityRule": "Parse whole JSON (optional enclosing code fence), then exact structural equality to deterministic gold; no semantic retry.",
+  "tasks": [
+    {
+      "id": 0,
+      "template": "extract",
+      "gold": {
+        "id": 13,
+        "qty": 5
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 13. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":13,\"score\":18,\"qty\":5},{\"id\":21,\"score\":12,\"qty\":6},{\"id\":51,\"score\":13,\"qty\":8},{\"id\":53,\"score\":3,\"qty\":1},{\"id\":64,\"score\":17,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 13. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":13,\"score\":18,\"qty\":5},{\"id\":21,\"score\":12,\"qty\":6},{\"id\":51,\"score\":13,\"qty\":8},{\"id\":53,\"score\":3,\"qty\":1},{\"id\":64,\"score\":17,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 254
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 13. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":13,\"score\":18,\"qty\":5},{\"id\":21,\"score\":12,\"qty\":6},{\"id\":51,\"score\":13,\"qty\":8},{\"id\":53,\"score\":3,\"qty\":1},{\"id\":64,\"score\":17,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 13. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":13,\"score\":18,\"qty\":5},{\"id\":21,\"score\":12,\"qty\":6},{\"id\":51,\"score\":13,\"qty\":8},{\"id\":53,\"score\":3,\"qty\":1},{\"id\":64,\"score\":17,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 138
+        }
+      }
+    },
+    {
+      "id": 1,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          10,
+          33,
+          48,
+          61,
+          91
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":10,\"score\":16,\"qty\":5},{\"id\":33,\"score\":14,\"qty\":9},{\"id\":48,\"score\":10,\"qty\":8},{\"id\":61,\"score\":12,\"qty\":7},{\"id\":91,\"score\":5,\"qty\":4}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":10,\"score\":16,\"qty\":5},{\"id\":33,\"score\":14,\"qty\":9},{\"id\":48,\"score\":10,\"qty\":8},{\"id\":61,\"score\":12,\"qty\":7},{\"id\":91,\"score\":5,\"qty\":4}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 246
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":10,\"score\":16,\"qty\":5},{\"id\":33,\"score\":14,\"qty\":9},{\"id\":48,\"score\":10,\"qty\":8},{\"id\":61,\"score\":12,\"qty\":7},{\"id\":91,\"score\":5,\"qty\":4}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":10,\"score\":16,\"qty\":5},{\"id\":33,\"score\":14,\"qty\":9},{\"id\":48,\"score\":10,\"qty\":8},{\"id\":61,\"score\":12,\"qty\":7},{\"id\":91,\"score\":5,\"qty\":4}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 130
+        }
+      }
+    },
+    {
+      "id": 2,
+      "template": "sum",
+      "gold": {
+        "sum": 23
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":21,\"score\":8,\"qty\":3},{\"id\":53,\"score\":8,\"qty\":3},{\"id\":79,\"score\":17,\"qty\":7},{\"id\":81,\"score\":9,\"qty\":3},{\"id\":85,\"score\":8,\"qty\":7}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":21,\"score\":8,\"qty\":3},{\"id\":53,\"score\":8,\"qty\":3},{\"id\":79,\"score\":17,\"qty\":7},{\"id\":81,\"score\":9,\"qty\":3},{\"id\":85,\"score\":8,\"qty\":7}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 242
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":21,\"score\":8,\"qty\":3},{\"id\":53,\"score\":8,\"qty\":3},{\"id\":79,\"score\":17,\"qty\":7},{\"id\":81,\"score\":9,\"qty\":3},{\"id\":85,\"score\":8,\"qty\":7}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":21,\"score\":8,\"qty\":3},{\"id\":53,\"score\":8,\"qty\":3},{\"id\":79,\"score\":17,\"qty\":7},{\"id\":81,\"score\":9,\"qty\":3},{\"id\":85,\"score\":8,\"qty\":7}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 126
+        }
+      }
+    },
+    {
+      "id": 3,
+      "template": "extract",
+      "gold": {
+        "id": 80,
+        "qty": 5
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 80. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":10,\"score\":8,\"qty\":8},{\"id\":19,\"score\":10,\"qty\":8},{\"id\":80,\"score\":2,\"qty\":5},{\"id\":88,\"score\":4,\"qty\":2},{\"id\":98,\"score\":9,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 80. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":10,\"score\":8,\"qty\":8},{\"id\":19,\"score\":10,\"qty\":8},{\"id\":80,\"score\":2,\"qty\":5},{\"id\":88,\"score\":4,\"qty\":2},{\"id\":98,\"score\":9,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 251
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 80. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":10,\"score\":8,\"qty\":8},{\"id\":19,\"score\":10,\"qty\":8},{\"id\":80,\"score\":2,\"qty\":5},{\"id\":88,\"score\":4,\"qty\":2},{\"id\":98,\"score\":9,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 80. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":10,\"score\":8,\"qty\":8},{\"id\":19,\"score\":10,\"qty\":8},{\"id\":80,\"score\":2,\"qty\":5},{\"id\":88,\"score\":4,\"qty\":2},{\"id\":98,\"score\":9,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 135
+        }
+      }
+    },
+    {
+      "id": 4,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          11,
+          22,
+          63,
+          72
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":11,\"score\":17,\"qty\":4},{\"id\":22,\"score\":10,\"qty\":4},{\"id\":63,\"score\":5,\"qty\":6},{\"id\":72,\"score\":14,\"qty\":9},{\"id\":86,\"score\":3,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":11,\"score\":17,\"qty\":4},{\"id\":22,\"score\":10,\"qty\":4},{\"id\":63,\"score\":5,\"qty\":6},{\"id\":72,\"score\":14,\"qty\":9},{\"id\":86,\"score\":3,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 245
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":11,\"score\":17,\"qty\":4},{\"id\":22,\"score\":10,\"qty\":4},{\"id\":63,\"score\":5,\"qty\":6},{\"id\":72,\"score\":14,\"qty\":9},{\"id\":86,\"score\":3,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":11,\"score\":17,\"qty\":4},{\"id\":22,\"score\":10,\"qty\":4},{\"id\":63,\"score\":5,\"qty\":6},{\"id\":72,\"score\":14,\"qty\":9},{\"id\":86,\"score\":3,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 129
+        }
+      }
+    },
+    {
+      "id": 5,
+      "template": "sum",
+      "gold": {
+        "sum": 29
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":14,\"score\":13,\"qty\":8},{\"id\":15,\"score\":13,\"qty\":9},{\"id\":28,\"score\":1,\"qty\":4},{\"id\":45,\"score\":10,\"qty\":6},{\"id\":92,\"score\":15,\"qty\":2}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":14,\"score\":13,\"qty\":8},{\"id\":15,\"score\":13,\"qty\":9},{\"id\":28,\"score\":1,\"qty\":4},{\"id\":45,\"score\":10,\"qty\":6},{\"id\":92,\"score\":15,\"qty\":2}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 245
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":14,\"score\":13,\"qty\":8},{\"id\":15,\"score\":13,\"qty\":9},{\"id\":28,\"score\":1,\"qty\":4},{\"id\":45,\"score\":10,\"qty\":6},{\"id\":92,\"score\":15,\"qty\":2}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":14,\"score\":13,\"qty\":8},{\"id\":15,\"score\":13,\"qty\":9},{\"id\":28,\"score\":1,\"qty\":4},{\"id\":45,\"score\":10,\"qty\":6},{\"id\":92,\"score\":15,\"qty\":2}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 129
+        }
+      }
+    },
+    {
+      "id": 6,
+      "template": "extract",
+      "gold": {
+        "id": 11,
+        "qty": 1
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 11. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":10,\"score\":14,\"qty\":9},{\"id\":11,\"score\":17,\"qty\":1},{\"id\":58,\"score\":12,\"qty\":9},{\"id\":83,\"score\":17,\"qty\":9},{\"id\":90,\"score\":1,\"qty\":8}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 11. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":10,\"score\":14,\"qty\":9},{\"id\":11,\"score\":17,\"qty\":1},{\"id\":58,\"score\":12,\"qty\":9},{\"id\":83,\"score\":17,\"qty\":9},{\"id\":90,\"score\":1,\"qty\":8}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 254
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 11. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":10,\"score\":14,\"qty\":9},{\"id\":11,\"score\":17,\"qty\":1},{\"id\":58,\"score\":12,\"qty\":9},{\"id\":83,\"score\":17,\"qty\":9},{\"id\":90,\"score\":1,\"qty\":8}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 11. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":10,\"score\":14,\"qty\":9},{\"id\":11,\"score\":17,\"qty\":1},{\"id\":58,\"score\":12,\"qty\":9},{\"id\":83,\"score\":17,\"qty\":9},{\"id\":90,\"score\":1,\"qty\":8}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 138
+        }
+      }
+    },
+    {
+      "id": 7,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          38,
+          84
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 11.\nRecords: [{\"id\":35,\"score\":8,\"qty\":3},{\"id\":38,\"score\":13,\"qty\":6},{\"id\":59,\"score\":4,\"qty\":7},{\"id\":71,\"score\":10,\"qty\":2},{\"id\":84,\"score\":11,\"qty\":9}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 11.\nRecords: [{\"id\":35,\"score\":8,\"qty\":3},{\"id\":38,\"score\":13,\"qty\":6},{\"id\":59,\"score\":4,\"qty\":7},{\"id\":71,\"score\":10,\"qty\":2},{\"id\":84,\"score\":11,\"qty\":9}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 246
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 11.\nRecords: [{\"id\":35,\"score\":8,\"qty\":3},{\"id\":38,\"score\":13,\"qty\":6},{\"id\":59,\"score\":4,\"qty\":7},{\"id\":71,\"score\":10,\"qty\":2},{\"id\":84,\"score\":11,\"qty\":9}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 11.\nRecords: [{\"id\":35,\"score\":8,\"qty\":3},{\"id\":38,\"score\":13,\"qty\":6},{\"id\":59,\"score\":4,\"qty\":7},{\"id\":71,\"score\":10,\"qty\":2},{\"id\":84,\"score\":11,\"qty\":9}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 130
+        }
+      }
+    },
+    {
+      "id": 8,
+      "template": "sum",
+      "gold": {
+        "sum": 16
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":15,\"score\":1,\"qty\":2},{\"id\":17,\"score\":3,\"qty\":5},{\"id\":60,\"score\":17,\"qty\":1},{\"id\":76,\"score\":3,\"qty\":4},{\"id\":85,\"score\":5,\"qty\":4}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":15,\"score\":1,\"qty\":2},{\"id\":17,\"score\":3,\"qty\":5},{\"id\":60,\"score\":17,\"qty\":1},{\"id\":76,\"score\":3,\"qty\":4},{\"id\":85,\"score\":5,\"qty\":4}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 242
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":15,\"score\":1,\"qty\":2},{\"id\":17,\"score\":3,\"qty\":5},{\"id\":60,\"score\":17,\"qty\":1},{\"id\":76,\"score\":3,\"qty\":4},{\"id\":85,\"score\":5,\"qty\":4}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":15,\"score\":1,\"qty\":2},{\"id\":17,\"score\":3,\"qty\":5},{\"id\":60,\"score\":17,\"qty\":1},{\"id\":76,\"score\":3,\"qty\":4},{\"id\":85,\"score\":5,\"qty\":4}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 126
+        }
+      }
+    },
+    {
+      "id": 9,
+      "template": "extract",
+      "gold": {
+        "id": 59,
+        "qty": 4
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 59. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":29,\"score\":17,\"qty\":5},{\"id\":53,\"score\":16,\"qty\":8},{\"id\":59,\"score\":2,\"qty\":4},{\"id\":61,\"score\":7,\"qty\":5},{\"id\":82,\"score\":17,\"qty\":7}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 59. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":29,\"score\":17,\"qty\":5},{\"id\":53,\"score\":16,\"qty\":8},{\"id\":59,\"score\":2,\"qty\":4},{\"id\":61,\"score\":7,\"qty\":5},{\"id\":82,\"score\":17,\"qty\":7}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 253
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 59. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":29,\"score\":17,\"qty\":5},{\"id\":53,\"score\":16,\"qty\":8},{\"id\":59,\"score\":2,\"qty\":4},{\"id\":61,\"score\":7,\"qty\":5},{\"id\":82,\"score\":17,\"qty\":7}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 59. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":29,\"score\":17,\"qty\":5},{\"id\":53,\"score\":16,\"qty\":8},{\"id\":59,\"score\":2,\"qty\":4},{\"id\":61,\"score\":7,\"qty\":5},{\"id\":82,\"score\":17,\"qty\":7}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 137
+        }
+      }
+    },
+    {
+      "id": 10,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          11,
+          13,
+          91
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 14.\nRecords: [{\"id\":11,\"score\":17,\"qty\":1},{\"id\":13,\"score\":19,\"qty\":7},{\"id\":48,\"score\":13,\"qty\":5},{\"id\":73,\"score\":2,\"qty\":2},{\"id\":91,\"score\":19,\"qty\":5}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 14.\nRecords: [{\"id\":11,\"score\":17,\"qty\":1},{\"id\":13,\"score\":19,\"qty\":7},{\"id\":48,\"score\":13,\"qty\":5},{\"id\":73,\"score\":2,\"qty\":2},{\"id\":91,\"score\":19,\"qty\":5}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 247
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 14.\nRecords: [{\"id\":11,\"score\":17,\"qty\":1},{\"id\":13,\"score\":19,\"qty\":7},{\"id\":48,\"score\":13,\"qty\":5},{\"id\":73,\"score\":2,\"qty\":2},{\"id\":91,\"score\":19,\"qty\":5}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 14.\nRecords: [{\"id\":11,\"score\":17,\"qty\":1},{\"id\":13,\"score\":19,\"qty\":7},{\"id\":48,\"score\":13,\"qty\":5},{\"id\":73,\"score\":2,\"qty\":2},{\"id\":91,\"score\":19,\"qty\":5}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 131
+        }
+      }
+    },
+    {
+      "id": 11,
+      "template": "sum",
+      "gold": {
+        "sum": 34
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":24,\"score\":17,\"qty\":6},{\"id\":32,\"score\":11,\"qty\":9},{\"id\":62,\"score\":13,\"qty\":8},{\"id\":70,\"score\":5,\"qty\":5},{\"id\":91,\"score\":18,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":24,\"score\":17,\"qty\":6},{\"id\":32,\"score\":11,\"qty\":9},{\"id\":62,\"score\":13,\"qty\":8},{\"id\":70,\"score\":5,\"qty\":5},{\"id\":91,\"score\":18,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 245
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":24,\"score\":17,\"qty\":6},{\"id\":32,\"score\":11,\"qty\":9},{\"id\":62,\"score\":13,\"qty\":8},{\"id\":70,\"score\":5,\"qty\":5},{\"id\":91,\"score\":18,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":24,\"score\":17,\"qty\":6},{\"id\":32,\"score\":11,\"qty\":9},{\"id\":62,\"score\":13,\"qty\":8},{\"id\":70,\"score\":5,\"qty\":5},{\"id\":91,\"score\":18,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 129
+        }
+      }
+    },
+    {
+      "id": 12,
+      "template": "extract",
+      "gold": {
+        "id": 97,
+        "qty": 2
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 97. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":18,\"score\":1,\"qty\":7},{\"id\":28,\"score\":3,\"qty\":7},{\"id\":36,\"score\":12,\"qty\":6},{\"id\":62,\"score\":6,\"qty\":2},{\"id\":97,\"score\":7,\"qty\":2}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 97. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":18,\"score\":1,\"qty\":7},{\"id\":28,\"score\":3,\"qty\":7},{\"id\":36,\"score\":12,\"qty\":6},{\"id\":62,\"score\":6,\"qty\":2},{\"id\":97,\"score\":7,\"qty\":2}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 251
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 97. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":18,\"score\":1,\"qty\":7},{\"id\":28,\"score\":3,\"qty\":7},{\"id\":36,\"score\":12,\"qty\":6},{\"id\":62,\"score\":6,\"qty\":2},{\"id\":97,\"score\":7,\"qty\":2}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 97. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":18,\"score\":1,\"qty\":7},{\"id\":28,\"score\":3,\"qty\":7},{\"id\":36,\"score\":12,\"qty\":6},{\"id\":62,\"score\":6,\"qty\":2},{\"id\":97,\"score\":7,\"qty\":2}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 135
+        }
+      }
+    },
+    {
+      "id": 13,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          49,
+          63,
+          72,
+          88
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 8.\nRecords: [{\"id\":11,\"score\":4,\"qty\":6},{\"id\":49,\"score\":14,\"qty\":8},{\"id\":63,\"score\":16,\"qty\":1},{\"id\":72,\"score\":9,\"qty\":1},{\"id\":88,\"score\":13,\"qty\":9}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 8.\nRecords: [{\"id\":11,\"score\":4,\"qty\":6},{\"id\":49,\"score\":14,\"qty\":8},{\"id\":63,\"score\":16,\"qty\":1},{\"id\":72,\"score\":9,\"qty\":1},{\"id\":88,\"score\":13,\"qty\":9}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 245
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 8.\nRecords: [{\"id\":11,\"score\":4,\"qty\":6},{\"id\":49,\"score\":14,\"qty\":8},{\"id\":63,\"score\":16,\"qty\":1},{\"id\":72,\"score\":9,\"qty\":1},{\"id\":88,\"score\":13,\"qty\":9}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 8.\nRecords: [{\"id\":11,\"score\":4,\"qty\":6},{\"id\":49,\"score\":14,\"qty\":8},{\"id\":63,\"score\":16,\"qty\":1},{\"id\":72,\"score\":9,\"qty\":1},{\"id\":88,\"score\":13,\"qty\":9}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 129
+        }
+      }
+    },
+    {
+      "id": 14,
+      "template": "sum",
+      "gold": {
+        "sum": 28
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":53,\"score\":19,\"qty\":2},{\"id\":61,\"score\":4,\"qty\":4},{\"id\":68,\"score\":10,\"qty\":5},{\"id\":75,\"score\":2,\"qty\":9},{\"id\":80,\"score\":11,\"qty\":8}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":53,\"score\":19,\"qty\":2},{\"id\":61,\"score\":4,\"qty\":4},{\"id\":68,\"score\":10,\"qty\":5},{\"id\":75,\"score\":2,\"qty\":9},{\"id\":80,\"score\":11,\"qty\":8}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 244
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":53,\"score\":19,\"qty\":2},{\"id\":61,\"score\":4,\"qty\":4},{\"id\":68,\"score\":10,\"qty\":5},{\"id\":75,\"score\":2,\"qty\":9},{\"id\":80,\"score\":11,\"qty\":8}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":53,\"score\":19,\"qty\":2},{\"id\":61,\"score\":4,\"qty\":4},{\"id\":68,\"score\":10,\"qty\":5},{\"id\":75,\"score\":2,\"qty\":9},{\"id\":80,\"score\":11,\"qty\":8}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 128
+        }
+      }
+    },
+    {
+      "id": 15,
+      "template": "extract",
+      "gold": {
+        "id": 95,
+        "qty": 5
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 95. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":27,\"score\":15,\"qty\":8},{\"id\":35,\"score\":16,\"qty\":9},{\"id\":37,\"score\":18,\"qty\":8},{\"id\":94,\"score\":16,\"qty\":1},{\"id\":95,\"score\":18,\"qty\":5}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 95. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":27,\"score\":15,\"qty\":8},{\"id\":35,\"score\":16,\"qty\":9},{\"id\":37,\"score\":18,\"qty\":8},{\"id\":94,\"score\":16,\"qty\":1},{\"id\":95,\"score\":18,\"qty\":5}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 255
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 95. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":27,\"score\":15,\"qty\":8},{\"id\":35,\"score\":16,\"qty\":9},{\"id\":37,\"score\":18,\"qty\":8},{\"id\":94,\"score\":16,\"qty\":1},{\"id\":95,\"score\":18,\"qty\":5}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 95. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":27,\"score\":15,\"qty\":8},{\"id\":35,\"score\":16,\"qty\":9},{\"id\":37,\"score\":18,\"qty\":8},{\"id\":94,\"score\":16,\"qty\":1},{\"id\":95,\"score\":18,\"qty\":5}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 139
+        }
+      }
+    },
+    {
+      "id": 16,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          38,
+          74,
+          76
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 9.\nRecords: [{\"id\":33,\"score\":8,\"qty\":6},{\"id\":38,\"score\":11,\"qty\":4},{\"id\":73,\"score\":6,\"qty\":7},{\"id\":74,\"score\":12,\"qty\":7},{\"id\":76,\"score\":9,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 9.\nRecords: [{\"id\":33,\"score\":8,\"qty\":6},{\"id\":38,\"score\":11,\"qty\":4},{\"id\":73,\"score\":6,\"qty\":7},{\"id\":74,\"score\":12,\"qty\":7},{\"id\":76,\"score\":9,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 244
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 9.\nRecords: [{\"id\":33,\"score\":8,\"qty\":6},{\"id\":38,\"score\":11,\"qty\":4},{\"id\":73,\"score\":6,\"qty\":7},{\"id\":74,\"score\":12,\"qty\":7},{\"id\":76,\"score\":9,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 9.\nRecords: [{\"id\":33,\"score\":8,\"qty\":6},{\"id\":38,\"score\":11,\"qty\":4},{\"id\":73,\"score\":6,\"qty\":7},{\"id\":74,\"score\":12,\"qty\":7},{\"id\":76,\"score\":9,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 128
+        }
+      }
+    },
+    {
+      "id": 17,
+      "template": "sum",
+      "gold": {
+        "sum": 32
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":27,\"score\":3,\"qty\":3},{\"id\":28,\"score\":1,\"qty\":8},{\"id\":67,\"score\":9,\"qty\":8},{\"id\":87,\"score\":5,\"qty\":6},{\"id\":94,\"score\":2,\"qty\":7}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":27,\"score\":3,\"qty\":3},{\"id\":28,\"score\":1,\"qty\":8},{\"id\":67,\"score\":9,\"qty\":8},{\"id\":87,\"score\":5,\"qty\":6},{\"id\":94,\"score\":2,\"qty\":7}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 241
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":27,\"score\":3,\"qty\":3},{\"id\":28,\"score\":1,\"qty\":8},{\"id\":67,\"score\":9,\"qty\":8},{\"id\":87,\"score\":5,\"qty\":6},{\"id\":94,\"score\":2,\"qty\":7}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":27,\"score\":3,\"qty\":3},{\"id\":28,\"score\":1,\"qty\":8},{\"id\":67,\"score\":9,\"qty\":8},{\"id\":87,\"score\":5,\"qty\":6},{\"id\":94,\"score\":2,\"qty\":7}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 125
+        }
+      }
+    },
+    {
+      "id": 18,
+      "template": "extract",
+      "gold": {
+        "id": 84,
+        "qty": 1
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 84. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":26,\"score\":18,\"qty\":5},{\"id\":60,\"score\":3,\"qty\":3},{\"id\":74,\"score\":19,\"qty\":4},{\"id\":84,\"score\":2,\"qty\":1},{\"id\":87,\"score\":14,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 84. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":26,\"score\":18,\"qty\":5},{\"id\":60,\"score\":3,\"qty\":3},{\"id\":74,\"score\":19,\"qty\":4},{\"id\":84,\"score\":2,\"qty\":1},{\"id\":87,\"score\":14,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 253
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 84. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":26,\"score\":18,\"qty\":5},{\"id\":60,\"score\":3,\"qty\":3},{\"id\":74,\"score\":19,\"qty\":4},{\"id\":84,\"score\":2,\"qty\":1},{\"id\":87,\"score\":14,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 84. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":26,\"score\":18,\"qty\":5},{\"id\":60,\"score\":3,\"qty\":3},{\"id\":74,\"score\":19,\"qty\":4},{\"id\":84,\"score\":2,\"qty\":1},{\"id\":87,\"score\":14,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 137
+        }
+      }
+    },
+    {
+      "id": 19,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          13,
+          55,
+          76
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":13,\"score\":17,\"qty\":7},{\"id\":19,\"score\":4,\"qty\":2},{\"id\":55,\"score\":15,\"qty\":2},{\"id\":57,\"score\":3,\"qty\":2},{\"id\":76,\"score\":13,\"qty\":2}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":13,\"score\":17,\"qty\":7},{\"id\":19,\"score\":4,\"qty\":2},{\"id\":55,\"score\":15,\"qty\":2},{\"id\":57,\"score\":3,\"qty\":2},{\"id\":76,\"score\":13,\"qty\":2}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 245
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":13,\"score\":17,\"qty\":7},{\"id\":19,\"score\":4,\"qty\":2},{\"id\":55,\"score\":15,\"qty\":2},{\"id\":57,\"score\":3,\"qty\":2},{\"id\":76,\"score\":13,\"qty\":2}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":13,\"score\":17,\"qty\":7},{\"id\":19,\"score\":4,\"qty\":2},{\"id\":55,\"score\":15,\"qty\":2},{\"id\":57,\"score\":3,\"qty\":2},{\"id\":76,\"score\":13,\"qty\":2}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 129
+        }
+      }
+    },
+    {
+      "id": 20,
+      "template": "sum",
+      "gold": {
+        "sum": 29
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":16,\"score\":1,\"qty\":9},{\"id\":57,\"score\":5,\"qty\":5},{\"id\":70,\"score\":11,\"qty\":7},{\"id\":79,\"score\":12,\"qty\":4},{\"id\":87,\"score\":4,\"qty\":4}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":16,\"score\":1,\"qty\":9},{\"id\":57,\"score\":5,\"qty\":5},{\"id\":70,\"score\":11,\"qty\":7},{\"id\":79,\"score\":12,\"qty\":4},{\"id\":87,\"score\":4,\"qty\":4}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 243
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":16,\"score\":1,\"qty\":9},{\"id\":57,\"score\":5,\"qty\":5},{\"id\":70,\"score\":11,\"qty\":7},{\"id\":79,\"score\":12,\"qty\":4},{\"id\":87,\"score\":4,\"qty\":4}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":16,\"score\":1,\"qty\":9},{\"id\":57,\"score\":5,\"qty\":5},{\"id\":70,\"score\":11,\"qty\":7},{\"id\":79,\"score\":12,\"qty\":4},{\"id\":87,\"score\":4,\"qty\":4}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 127
+        }
+      }
+    },
+    {
+      "id": 21,
+      "template": "extract",
+      "gold": {
+        "id": 73,
+        "qty": 8
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 73. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":16,\"score\":8,\"qty\":7},{\"id\":51,\"score\":9,\"qty\":6},{\"id\":73,\"score\":10,\"qty\":8},{\"id\":74,\"score\":18,\"qty\":6},{\"id\":81,\"score\":19,\"qty\":4}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 73. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":16,\"score\":8,\"qty\":7},{\"id\":51,\"score\":9,\"qty\":6},{\"id\":73,\"score\":10,\"qty\":8},{\"id\":74,\"score\":18,\"qty\":6},{\"id\":81,\"score\":19,\"qty\":4}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 253
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 73. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":16,\"score\":8,\"qty\":7},{\"id\":51,\"score\":9,\"qty\":6},{\"id\":73,\"score\":10,\"qty\":8},{\"id\":74,\"score\":18,\"qty\":6},{\"id\":81,\"score\":19,\"qty\":4}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 73. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":16,\"score\":8,\"qty\":7},{\"id\":51,\"score\":9,\"qty\":6},{\"id\":73,\"score\":10,\"qty\":8},{\"id\":74,\"score\":18,\"qty\":6},{\"id\":81,\"score\":19,\"qty\":4}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 137
+        }
+      }
+    },
+    {
+      "id": 22,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          17,
+          37,
+          59
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":12,\"score\":4,\"qty\":9},{\"id\":17,\"score\":7,\"qty\":7},{\"id\":37,\"score\":16,\"qty\":9},{\"id\":46,\"score\":2,\"qty\":7},{\"id\":59,\"score\":10,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":12,\"score\":4,\"qty\":9},{\"id\":17,\"score\":7,\"qty\":7},{\"id\":37,\"score\":16,\"qty\":9},{\"id\":46,\"score\":2,\"qty\":7},{\"id\":59,\"score\":10,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 244
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":12,\"score\":4,\"qty\":9},{\"id\":17,\"score\":7,\"qty\":7},{\"id\":37,\"score\":16,\"qty\":9},{\"id\":46,\"score\":2,\"qty\":7},{\"id\":59,\"score\":10,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":12,\"score\":4,\"qty\":9},{\"id\":17,\"score\":7,\"qty\":7},{\"id\":37,\"score\":16,\"qty\":9},{\"id\":46,\"score\":2,\"qty\":7},{\"id\":59,\"score\":10,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 128
+        }
+      }
+    },
+    {
+      "id": 23,
+      "template": "sum",
+      "gold": {
+        "sum": 25
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":10,\"score\":5,\"qty\":6},{\"id\":47,\"score\":11,\"qty\":1},{\"id\":69,\"score\":17,\"qty\":3},{\"id\":80,\"score\":13,\"qty\":7},{\"id\":89,\"score\":3,\"qty\":8}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":10,\"score\":5,\"qty\":6},{\"id\":47,\"score\":11,\"qty\":1},{\"id\":69,\"score\":17,\"qty\":3},{\"id\":80,\"score\":13,\"qty\":7},{\"id\":89,\"score\":3,\"qty\":8}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 244
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":10,\"score\":5,\"qty\":6},{\"id\":47,\"score\":11,\"qty\":1},{\"id\":69,\"score\":17,\"qty\":3},{\"id\":80,\"score\":13,\"qty\":7},{\"id\":89,\"score\":3,\"qty\":8}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":10,\"score\":5,\"qty\":6},{\"id\":47,\"score\":11,\"qty\":1},{\"id\":69,\"score\":17,\"qty\":3},{\"id\":80,\"score\":13,\"qty\":7},{\"id\":89,\"score\":3,\"qty\":8}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 128
+        }
+      }
+    },
+    {
+      "id": 24,
+      "template": "extract",
+      "gold": {
+        "id": 26,
+        "qty": 3
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 26. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":24,\"score\":12,\"qty\":2},{\"id\":26,\"score\":7,\"qty\":3},{\"id\":35,\"score\":16,\"qty\":2},{\"id\":72,\"score\":3,\"qty\":7},{\"id\":76,\"score\":1,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 26. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":24,\"score\":12,\"qty\":2},{\"id\":26,\"score\":7,\"qty\":3},{\"id\":35,\"score\":16,\"qty\":2},{\"id\":72,\"score\":3,\"qty\":7},{\"id\":76,\"score\":1,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 252
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 26. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":24,\"score\":12,\"qty\":2},{\"id\":26,\"score\":7,\"qty\":3},{\"id\":35,\"score\":16,\"qty\":2},{\"id\":72,\"score\":3,\"qty\":7},{\"id\":76,\"score\":1,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 26. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":24,\"score\":12,\"qty\":2},{\"id\":26,\"score\":7,\"qty\":3},{\"id\":35,\"score\":16,\"qty\":2},{\"id\":72,\"score\":3,\"qty\":7},{\"id\":76,\"score\":1,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 136
+        }
+      }
+    },
+    {
+      "id": 25,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          38,
+          42,
+          94
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 7.\nRecords: [{\"id\":33,\"score\":1,\"qty\":5},{\"id\":38,\"score\":15,\"qty\":1},{\"id\":42,\"score\":18,\"qty\":7},{\"id\":63,\"score\":3,\"qty\":8},{\"id\":94,\"score\":11,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 7.\nRecords: [{\"id\":33,\"score\":1,\"qty\":5},{\"id\":38,\"score\":15,\"qty\":1},{\"id\":42,\"score\":18,\"qty\":7},{\"id\":63,\"score\":3,\"qty\":8},{\"id\":94,\"score\":11,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 245
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 7.\nRecords: [{\"id\":33,\"score\":1,\"qty\":5},{\"id\":38,\"score\":15,\"qty\":1},{\"id\":42,\"score\":18,\"qty\":7},{\"id\":63,\"score\":3,\"qty\":8},{\"id\":94,\"score\":11,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 7.\nRecords: [{\"id\":33,\"score\":1,\"qty\":5},{\"id\":38,\"score\":15,\"qty\":1},{\"id\":42,\"score\":18,\"qty\":7},{\"id\":63,\"score\":3,\"qty\":8},{\"id\":94,\"score\":11,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 129
+        }
+      }
+    },
+    {
+      "id": 26,
+      "template": "sum",
+      "gold": {
+        "sum": 18
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":14,\"score\":15,\"qty\":4},{\"id\":37,\"score\":2,\"qty\":1},{\"id\":60,\"score\":2,\"qty\":9},{\"id\":78,\"score\":7,\"qty\":2},{\"id\":79,\"score\":12,\"qty\":2}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":14,\"score\":15,\"qty\":4},{\"id\":37,\"score\":2,\"qty\":1},{\"id\":60,\"score\":2,\"qty\":9},{\"id\":78,\"score\":7,\"qty\":2},{\"id\":79,\"score\":12,\"qty\":2}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 243
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":14,\"score\":15,\"qty\":4},{\"id\":37,\"score\":2,\"qty\":1},{\"id\":60,\"score\":2,\"qty\":9},{\"id\":78,\"score\":7,\"qty\":2},{\"id\":79,\"score\":12,\"qty\":2}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":14,\"score\":15,\"qty\":4},{\"id\":37,\"score\":2,\"qty\":1},{\"id\":60,\"score\":2,\"qty\":9},{\"id\":78,\"score\":7,\"qty\":2},{\"id\":79,\"score\":12,\"qty\":2}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 127
+        }
+      }
+    },
+    {
+      "id": 27,
+      "template": "extract",
+      "gold": {
+        "id": 77,
+        "qty": 3
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 77. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":29,\"score\":18,\"qty\":3},{\"id\":34,\"score\":11,\"qty\":8},{\"id\":40,\"score\":13,\"qty\":8},{\"id\":45,\"score\":12,\"qty\":3},{\"id\":77,\"score\":15,\"qty\":3}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 77. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":29,\"score\":18,\"qty\":3},{\"id\":34,\"score\":11,\"qty\":8},{\"id\":40,\"score\":13,\"qty\":8},{\"id\":45,\"score\":12,\"qty\":3},{\"id\":77,\"score\":15,\"qty\":3}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 255
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 77. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":29,\"score\":18,\"qty\":3},{\"id\":34,\"score\":11,\"qty\":8},{\"id\":40,\"score\":13,\"qty\":8},{\"id\":45,\"score\":12,\"qty\":3},{\"id\":77,\"score\":15,\"qty\":3}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 77. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":29,\"score\":18,\"qty\":3},{\"id\":34,\"score\":11,\"qty\":8},{\"id\":40,\"score\":13,\"qty\":8},{\"id\":45,\"score\":12,\"qty\":3},{\"id\":77,\"score\":15,\"qty\":3}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 139
+        }
+      }
+    },
+    {
+      "id": 28,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          30
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 11.\nRecords: [{\"id\":19,\"score\":10,\"qty\":5},{\"id\":24,\"score\":8,\"qty\":6},{\"id\":30,\"score\":16,\"qty\":2},{\"id\":49,\"score\":4,\"qty\":9},{\"id\":55,\"score\":2,\"qty\":7}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 11.\nRecords: [{\"id\":19,\"score\":10,\"qty\":5},{\"id\":24,\"score\":8,\"qty\":6},{\"id\":30,\"score\":16,\"qty\":2},{\"id\":49,\"score\":4,\"qty\":9},{\"id\":55,\"score\":2,\"qty\":7}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 245
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 11.\nRecords: [{\"id\":19,\"score\":10,\"qty\":5},{\"id\":24,\"score\":8,\"qty\":6},{\"id\":30,\"score\":16,\"qty\":2},{\"id\":49,\"score\":4,\"qty\":9},{\"id\":55,\"score\":2,\"qty\":7}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 11.\nRecords: [{\"id\":19,\"score\":10,\"qty\":5},{\"id\":24,\"score\":8,\"qty\":6},{\"id\":30,\"score\":16,\"qty\":2},{\"id\":49,\"score\":4,\"qty\":9},{\"id\":55,\"score\":2,\"qty\":7}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 129
+        }
+      }
+    },
+    {
+      "id": 29,
+      "template": "sum",
+      "gold": {
+        "sum": 26
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":33,\"score\":5,\"qty\":5},{\"id\":40,\"score\":7,\"qty\":1},{\"id\":41,\"score\":16,\"qty\":5},{\"id\":42,\"score\":15,\"qty\":8},{\"id\":47,\"score\":17,\"qty\":7}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":33,\"score\":5,\"qty\":5},{\"id\":40,\"score\":7,\"qty\":1},{\"id\":41,\"score\":16,\"qty\":5},{\"id\":42,\"score\":15,\"qty\":8},{\"id\":47,\"score\":17,\"qty\":7}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 244
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":33,\"score\":5,\"qty\":5},{\"id\":40,\"score\":7,\"qty\":1},{\"id\":41,\"score\":16,\"qty\":5},{\"id\":42,\"score\":15,\"qty\":8},{\"id\":47,\"score\":17,\"qty\":7}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":33,\"score\":5,\"qty\":5},{\"id\":40,\"score\":7,\"qty\":1},{\"id\":41,\"score\":16,\"qty\":5},{\"id\":42,\"score\":15,\"qty\":8},{\"id\":47,\"score\":17,\"qty\":7}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 128
+        }
+      }
+    },
+    {
+      "id": 30,
+      "template": "extract",
+      "gold": {
+        "id": 55,
+        "qty": 6
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 55. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":18,\"score\":10,\"qty\":3},{\"id\":46,\"score\":3,\"qty\":4},{\"id\":51,\"score\":2,\"qty\":5},{\"id\":55,\"score\":14,\"qty\":6},{\"id\":61,\"score\":13,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 55. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":18,\"score\":10,\"qty\":3},{\"id\":46,\"score\":3,\"qty\":4},{\"id\":51,\"score\":2,\"qty\":5},{\"id\":55,\"score\":14,\"qty\":6},{\"id\":61,\"score\":13,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 253
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 55. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":18,\"score\":10,\"qty\":3},{\"id\":46,\"score\":3,\"qty\":4},{\"id\":51,\"score\":2,\"qty\":5},{\"id\":55,\"score\":14,\"qty\":6},{\"id\":61,\"score\":13,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 55. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":18,\"score\":10,\"qty\":3},{\"id\":46,\"score\":3,\"qty\":4},{\"id\":51,\"score\":2,\"qty\":5},{\"id\":55,\"score\":14,\"qty\":6},{\"id\":61,\"score\":13,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 137
+        }
+      }
+    },
+    {
+      "id": 31,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          19,
+          77,
+          82,
+          91
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":19,\"score\":15,\"qty\":4},{\"id\":40,\"score\":3,\"qty\":2},{\"id\":77,\"score\":17,\"qty\":2},{\"id\":82,\"score\":17,\"qty\":6},{\"id\":91,\"score\":6,\"qty\":2}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":19,\"score\":15,\"qty\":4},{\"id\":40,\"score\":3,\"qty\":2},{\"id\":77,\"score\":17,\"qty\":2},{\"id\":82,\"score\":17,\"qty\":6},{\"id\":91,\"score\":6,\"qty\":2}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 245
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":19,\"score\":15,\"qty\":4},{\"id\":40,\"score\":3,\"qty\":2},{\"id\":77,\"score\":17,\"qty\":2},{\"id\":82,\"score\":17,\"qty\":6},{\"id\":91,\"score\":6,\"qty\":2}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":19,\"score\":15,\"qty\":4},{\"id\":40,\"score\":3,\"qty\":2},{\"id\":77,\"score\":17,\"qty\":2},{\"id\":82,\"score\":17,\"qty\":6},{\"id\":91,\"score\":6,\"qty\":2}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 129
+        }
+      }
+    },
+    {
+      "id": 32,
+      "template": "sum",
+      "gold": {
+        "sum": 28
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":19,\"score\":18,\"qty\":7},{\"id\":27,\"score\":17,\"qty\":6},{\"id\":42,\"score\":13,\"qty\":5},{\"id\":57,\"score\":18,\"qty\":7},{\"id\":82,\"score\":16,\"qty\":3}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":19,\"score\":18,\"qty\":7},{\"id\":27,\"score\":17,\"qty\":6},{\"id\":42,\"score\":13,\"qty\":5},{\"id\":57,\"score\":18,\"qty\":7},{\"id\":82,\"score\":16,\"qty\":3}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 246
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":19,\"score\":18,\"qty\":7},{\"id\":27,\"score\":17,\"qty\":6},{\"id\":42,\"score\":13,\"qty\":5},{\"id\":57,\"score\":18,\"qty\":7},{\"id\":82,\"score\":16,\"qty\":3}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":19,\"score\":18,\"qty\":7},{\"id\":27,\"score\":17,\"qty\":6},{\"id\":42,\"score\":13,\"qty\":5},{\"id\":57,\"score\":18,\"qty\":7},{\"id\":82,\"score\":16,\"qty\":3}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 130
+        }
+      }
+    },
+    {
+      "id": 33,
+      "template": "extract",
+      "gold": {
+        "id": 45,
+        "qty": 5
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 45. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":35,\"score\":9,\"qty\":5},{\"id\":45,\"score\":3,\"qty\":5},{\"id\":53,\"score\":13,\"qty\":7},{\"id\":55,\"score\":1,\"qty\":2},{\"id\":88,\"score\":2,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 45. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":35,\"score\":9,\"qty\":5},{\"id\":45,\"score\":3,\"qty\":5},{\"id\":53,\"score\":13,\"qty\":7},{\"id\":55,\"score\":1,\"qty\":2},{\"id\":88,\"score\":2,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 251
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 45. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":35,\"score\":9,\"qty\":5},{\"id\":45,\"score\":3,\"qty\":5},{\"id\":53,\"score\":13,\"qty\":7},{\"id\":55,\"score\":1,\"qty\":2},{\"id\":88,\"score\":2,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 45. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":35,\"score\":9,\"qty\":5},{\"id\":45,\"score\":3,\"qty\":5},{\"id\":53,\"score\":13,\"qty\":7},{\"id\":55,\"score\":1,\"qty\":2},{\"id\":88,\"score\":2,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 135
+        }
+      }
+    },
+    {
+      "id": 34,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          75
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":16,\"score\":2,\"qty\":7},{\"id\":44,\"score\":1,\"qty\":4},{\"id\":51,\"score\":3,\"qty\":3},{\"id\":75,\"score\":18,\"qty\":4},{\"id\":82,\"score\":4,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":16,\"score\":2,\"qty\":7},{\"id\":44,\"score\":1,\"qty\":4},{\"id\":51,\"score\":3,\"qty\":3},{\"id\":75,\"score\":18,\"qty\":4},{\"id\":82,\"score\":4,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 243
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":16,\"score\":2,\"qty\":7},{\"id\":44,\"score\":1,\"qty\":4},{\"id\":51,\"score\":3,\"qty\":3},{\"id\":75,\"score\":18,\"qty\":4},{\"id\":82,\"score\":4,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":16,\"score\":2,\"qty\":7},{\"id\":44,\"score\":1,\"qty\":4},{\"id\":51,\"score\":3,\"qty\":3},{\"id\":75,\"score\":18,\"qty\":4},{\"id\":82,\"score\":4,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 127
+        }
+      }
+    },
+    {
+      "id": 35,
+      "template": "sum",
+      "gold": {
+        "sum": 25
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":34,\"score\":2,\"qty\":7},{\"id\":43,\"score\":3,\"qty\":1},{\"id\":60,\"score\":10,\"qty\":4},{\"id\":62,\"score\":13,\"qty\":7},{\"id\":97,\"score\":10,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":34,\"score\":2,\"qty\":7},{\"id\":43,\"score\":3,\"qty\":1},{\"id\":60,\"score\":10,\"qty\":4},{\"id\":62,\"score\":13,\"qty\":7},{\"id\":97,\"score\":10,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 244
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":34,\"score\":2,\"qty\":7},{\"id\":43,\"score\":3,\"qty\":1},{\"id\":60,\"score\":10,\"qty\":4},{\"id\":62,\"score\":13,\"qty\":7},{\"id\":97,\"score\":10,\"qty\":6}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":34,\"score\":2,\"qty\":7},{\"id\":43,\"score\":3,\"qty\":1},{\"id\":60,\"score\":10,\"qty\":4},{\"id\":62,\"score\":13,\"qty\":7},{\"id\":97,\"score\":10,\"qty\":6}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 128
+        }
+      }
+    },
+    {
+      "id": 36,
+      "template": "extract",
+      "gold": {
+        "id": 48,
+        "qty": 9
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 48. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":27,\"score\":14,\"qty\":5},{\"id\":34,\"score\":12,\"qty\":8},{\"id\":48,\"score\":11,\"qty\":9},{\"id\":63,\"score\":15,\"qty\":5},{\"id\":96,\"score\":4,\"qty\":9}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 48. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":27,\"score\":14,\"qty\":5},{\"id\":34,\"score\":12,\"qty\":8},{\"id\":48,\"score\":11,\"qty\":9},{\"id\":63,\"score\":15,\"qty\":5},{\"id\":96,\"score\":4,\"qty\":9}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 254
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 48. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":27,\"score\":14,\"qty\":5},{\"id\":34,\"score\":12,\"qty\":8},{\"id\":48,\"score\":11,\"qty\":9},{\"id\":63,\"score\":15,\"qty\":5},{\"id\":96,\"score\":4,\"qty\":9}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 48. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":27,\"score\":14,\"qty\":5},{\"id\":34,\"score\":12,\"qty\":8},{\"id\":48,\"score\":11,\"qty\":9},{\"id\":63,\"score\":15,\"qty\":5},{\"id\":96,\"score\":4,\"qty\":9}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 138
+        }
+      }
+    },
+    {
+      "id": 37,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          50
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 10.\nRecords: [{\"id\":19,\"score\":7,\"qty\":2},{\"id\":30,\"score\":3,\"qty\":3},{\"id\":50,\"score\":13,\"qty\":9},{\"id\":70,\"score\":1,\"qty\":4},{\"id\":81,\"score\":5,\"qty\":2}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 10.\nRecords: [{\"id\":19,\"score\":7,\"qty\":2},{\"id\":30,\"score\":3,\"qty\":3},{\"id\":50,\"score\":13,\"qty\":9},{\"id\":70,\"score\":1,\"qty\":4},{\"id\":81,\"score\":5,\"qty\":2}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 244
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 10.\nRecords: [{\"id\":19,\"score\":7,\"qty\":2},{\"id\":30,\"score\":3,\"qty\":3},{\"id\":50,\"score\":13,\"qty\":9},{\"id\":70,\"score\":1,\"qty\":4},{\"id\":81,\"score\":5,\"qty\":2}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 10.\nRecords: [{\"id\":19,\"score\":7,\"qty\":2},{\"id\":30,\"score\":3,\"qty\":3},{\"id\":50,\"score\":13,\"qty\":9},{\"id\":70,\"score\":1,\"qty\":4},{\"id\":81,\"score\":5,\"qty\":2}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 128
+        }
+      }
+    },
+    {
+      "id": 38,
+      "template": "sum",
+      "gold": {
+        "sum": 28
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":18,\"score\":10,\"qty\":1},{\"id\":33,\"score\":5,\"qty\":3},{\"id\":58,\"score\":14,\"qty\":9},{\"id\":60,\"score\":3,\"qty\":7},{\"id\":69,\"score\":16,\"qty\":8}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":18,\"score\":10,\"qty\":1},{\"id\":33,\"score\":5,\"qty\":3},{\"id\":58,\"score\":14,\"qty\":9},{\"id\":60,\"score\":3,\"qty\":7},{\"id\":69,\"score\":16,\"qty\":8}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 244
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":18,\"score\":10,\"qty\":1},{\"id\":33,\"score\":5,\"qty\":3},{\"id\":58,\"score\":14,\"qty\":9},{\"id\":60,\"score\":3,\"qty\":7},{\"id\":69,\"score\":16,\"qty\":8}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":18,\"score\":10,\"qty\":1},{\"id\":33,\"score\":5,\"qty\":3},{\"id\":58,\"score\":14,\"qty\":9},{\"id\":60,\"score\":3,\"qty\":7},{\"id\":69,\"score\":16,\"qty\":8}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 128
+        }
+      }
+    },
+    {
+      "id": 39,
+      "template": "extract",
+      "gold": {
+        "id": 82,
+        "qty": 8
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 82. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":39,\"score\":15,\"qty\":1},{\"id\":65,\"score\":16,\"qty\":8},{\"id\":80,\"score\":13,\"qty\":4},{\"id\":82,\"score\":12,\"qty\":8},{\"id\":85,\"score\":8,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 82. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":39,\"score\":15,\"qty\":1},{\"id\":65,\"score\":16,\"qty\":8},{\"id\":80,\"score\":13,\"qty\":4},{\"id\":82,\"score\":12,\"qty\":8},{\"id\":85,\"score\":8,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 254
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 82. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":39,\"score\":15,\"qty\":1},{\"id\":65,\"score\":16,\"qty\":8},{\"id\":80,\"score\":13,\"qty\":4},{\"id\":82,\"score\":12,\"qty\":8},{\"id\":85,\"score\":8,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 82. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":39,\"score\":15,\"qty\":1},{\"id\":65,\"score\":16,\"qty\":8},{\"id\":80,\"score\":13,\"qty\":4},{\"id\":82,\"score\":12,\"qty\":8},{\"id\":85,\"score\":8,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 138
+        }
+      }
+    },
+    {
+      "id": 40,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          10,
+          28,
+          60,
+          92,
+          98
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":10,\"score\":11,\"qty\":8},{\"id\":28,\"score\":16,\"qty\":6},{\"id\":60,\"score\":11,\"qty\":5},{\"id\":92,\"score\":10,\"qty\":5},{\"id\":98,\"score\":13,\"qty\":4}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":10,\"score\":11,\"qty\":8},{\"id\":28,\"score\":16,\"qty\":6},{\"id\":60,\"score\":11,\"qty\":5},{\"id\":92,\"score\":10,\"qty\":5},{\"id\":98,\"score\":13,\"qty\":4}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 247
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":10,\"score\":11,\"qty\":8},{\"id\":28,\"score\":16,\"qty\":6},{\"id\":60,\"score\":11,\"qty\":5},{\"id\":92,\"score\":10,\"qty\":5},{\"id\":98,\"score\":13,\"qty\":4}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 5.\nRecords: [{\"id\":10,\"score\":11,\"qty\":8},{\"id\":28,\"score\":16,\"qty\":6},{\"id\":60,\"score\":11,\"qty\":5},{\"id\":92,\"score\":10,\"qty\":5},{\"id\":98,\"score\":13,\"qty\":4}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 131
+        }
+      }
+    },
+    {
+      "id": 41,
+      "template": "sum",
+      "gold": {
+        "sum": 24
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":18,\"score\":15,\"qty\":7},{\"id\":29,\"score\":3,\"qty\":3},{\"id\":35,\"score\":14,\"qty\":7},{\"id\":69,\"score\":8,\"qty\":6},{\"id\":93,\"score\":7,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":18,\"score\":15,\"qty\":7},{\"id\":29,\"score\":3,\"qty\":3},{\"id\":35,\"score\":14,\"qty\":7},{\"id\":69,\"score\":8,\"qty\":6},{\"id\":93,\"score\":7,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 243
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":18,\"score\":15,\"qty\":7},{\"id\":29,\"score\":3,\"qty\":3},{\"id\":35,\"score\":14,\"qty\":7},{\"id\":69,\"score\":8,\"qty\":6},{\"id\":93,\"score\":7,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":18,\"score\":15,\"qty\":7},{\"id\":29,\"score\":3,\"qty\":3},{\"id\":35,\"score\":14,\"qty\":7},{\"id\":69,\"score\":8,\"qty\":6},{\"id\":93,\"score\":7,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 127
+        }
+      }
+    },
+    {
+      "id": 42,
+      "template": "extract",
+      "gold": {
+        "id": 75,
+        "qty": 7
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 75. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":18,\"score\":4,\"qty\":4},{\"id\":24,\"score\":16,\"qty\":3},{\"id\":27,\"score\":16,\"qty\":8},{\"id\":29,\"score\":19,\"qty\":2},{\"id\":75,\"score\":10,\"qty\":7}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 75. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":18,\"score\":4,\"qty\":4},{\"id\":24,\"score\":16,\"qty\":3},{\"id\":27,\"score\":16,\"qty\":8},{\"id\":29,\"score\":19,\"qty\":2},{\"id\":75,\"score\":10,\"qty\":7}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 254
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 75. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":18,\"score\":4,\"qty\":4},{\"id\":24,\"score\":16,\"qty\":3},{\"id\":27,\"score\":16,\"qty\":8},{\"id\":29,\"score\":19,\"qty\":2},{\"id\":75,\"score\":10,\"qty\":7}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 75. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":18,\"score\":4,\"qty\":4},{\"id\":24,\"score\":16,\"qty\":3},{\"id\":27,\"score\":16,\"qty\":8},{\"id\":29,\"score\":19,\"qty\":2},{\"id\":75,\"score\":10,\"qty\":7}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 138
+        }
+      }
+    },
+    {
+      "id": 43,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          15,
+          41,
+          45,
+          53,
+          81
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 7.\nRecords: [{\"id\":15,\"score\":15,\"qty\":2},{\"id\":41,\"score\":9,\"qty\":1},{\"id\":45,\"score\":19,\"qty\":5},{\"id\":53,\"score\":10,\"qty\":9},{\"id\":81,\"score\":11,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 7.\nRecords: [{\"id\":15,\"score\":15,\"qty\":2},{\"id\":41,\"score\":9,\"qty\":1},{\"id\":45,\"score\":19,\"qty\":5},{\"id\":53,\"score\":10,\"qty\":9},{\"id\":81,\"score\":11,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 246
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 7.\nRecords: [{\"id\":15,\"score\":15,\"qty\":2},{\"id\":41,\"score\":9,\"qty\":1},{\"id\":45,\"score\":19,\"qty\":5},{\"id\":53,\"score\":10,\"qty\":9},{\"id\":81,\"score\":11,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 7.\nRecords: [{\"id\":15,\"score\":15,\"qty\":2},{\"id\":41,\"score\":9,\"qty\":1},{\"id\":45,\"score\":19,\"qty\":5},{\"id\":53,\"score\":10,\"qty\":9},{\"id\":81,\"score\":11,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 130
+        }
+      }
+    },
+    {
+      "id": 44,
+      "template": "sum",
+      "gold": {
+        "sum": 18
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":15,\"score\":17,\"qty\":3},{\"id\":16,\"score\":14,\"qty\":6},{\"id\":27,\"score\":6,\"qty\":6},{\"id\":32,\"score\":5,\"qty\":2},{\"id\":73,\"score\":2,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":15,\"score\":17,\"qty\":3},{\"id\":16,\"score\":14,\"qty\":6},{\"id\":27,\"score\":6,\"qty\":6},{\"id\":32,\"score\":5,\"qty\":2},{\"id\":73,\"score\":2,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 243
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":15,\"score\":17,\"qty\":3},{\"id\":16,\"score\":14,\"qty\":6},{\"id\":27,\"score\":6,\"qty\":6},{\"id\":32,\"score\":5,\"qty\":2},{\"id\":73,\"score\":2,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":15,\"score\":17,\"qty\":3},{\"id\":16,\"score\":14,\"qty\":6},{\"id\":27,\"score\":6,\"qty\":6},{\"id\":32,\"score\":5,\"qty\":2},{\"id\":73,\"score\":2,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 127
+        }
+      }
+    },
+    {
+      "id": 45,
+      "template": "extract",
+      "gold": {
+        "id": 55,
+        "qty": 3
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 55. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":22,\"score\":12,\"qty\":6},{\"id\":55,\"score\":16,\"qty\":3},{\"id\":74,\"score\":8,\"qty\":8},{\"id\":79,\"score\":10,\"qty\":7},{\"id\":84,\"score\":15,\"qty\":2}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nFind the record with id 55. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":22,\"score\":12,\"qty\":6},{\"id\":55,\"score\":16,\"qty\":3},{\"id\":74,\"score\":8,\"qty\":8},{\"id\":79,\"score\":10,\"qty\":7},{\"id\":84,\"score\":15,\"qty\":2}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 254
+        },
+        "compact": {
+          "userPrompt": "Find the record with id 55. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":22,\"score\":12,\"qty\":6},{\"id\":55,\"score\":16,\"qty\":3},{\"id\":74,\"score\":8,\"qty\":8},{\"id\":79,\"score\":10,\"qty\":7},{\"id\":84,\"score\":15,\"qty\":2}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nFind the record with id 55. Return its id and qty as a JSON object with exactly the keys \"id\" and \"qty\" and integer values.\nRecords: [{\"id\":22,\"score\":12,\"qty\":6},{\"id\":55,\"score\":16,\"qty\":3},{\"id\":74,\"score\":8,\"qty\":8},{\"id\":79,\"score\":10,\"qty\":7},{\"id\":84,\"score\":15,\"qty\":2}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 138
+        }
+      }
+    },
+    {
+      "id": 46,
+      "template": "filter",
+      "gold": {
+        "ids": [
+          27,
+          38,
+          81,
+          86
+        ]
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":27,\"score\":10,\"qty\":6},{\"id\":38,\"score\":9,\"qty\":3},{\"id\":68,\"score\":2,\"qty\":7},{\"id\":81,\"score\":8,\"qty\":4},{\"id\":86,\"score\":13,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":27,\"score\":10,\"qty\":6},{\"id\":38,\"score\":9,\"qty\":3},{\"id\":68,\"score\":2,\"qty\":7},{\"id\":81,\"score\":8,\"qty\":4},{\"id\":86,\"score\":13,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 244
+        },
+        "compact": {
+          "userPrompt": "Return a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":27,\"score\":10,\"qty\":6},{\"id\":38,\"score\":9,\"qty\":3},{\"id\":68,\"score\":2,\"qty\":7},{\"id\":81,\"score\":8,\"qty\":4},{\"id\":86,\"score\":13,\"qty\":1}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nReturn a JSON object with the sole key \"ids\": the ascending array of record ids whose score is at least 6.\nRecords: [{\"id\":27,\"score\":10,\"qty\":6},{\"id\":38,\"score\":9,\"qty\":3},{\"id\":68,\"score\":2,\"qty\":7},{\"id\":81,\"score\":8,\"qty\":4},{\"id\":86,\"score\":13,\"qty\":1}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 128
+        }
+      }
+    },
+    {
+      "id": 47,
+      "template": "sum",
+      "gold": {
+        "sum": 12
+      },
+      "maxOutput": 64,
+      "forms": {
+        "original": {
+          "userPrompt": "You are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":14,\"score\":15,\"qty\":5},{\"id\":52,\"score\":9,\"qty\":1},{\"id\":63,\"score\":8,\"qty\":1},{\"id\":78,\"score\":11,\"qty\":1},{\"id\":81,\"score\":7,\"qty\":4}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nYou are completing a small structured-data task. Please read the entire request carefully before producing the answer. Accuracy and following the requested answer format are both important. The supplied records are the complete data for this task; there is no need to use any external knowledge. Perform exactly the requested operation on these records. Check that the result uses the requested field names and value types. Do not add a greeting, introductory sentence, explanatory note, concluding sentence, or any extra fields. The answer will be checked automatically, so a valid JSON answer is required. Here are the task-specific instructions.\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":14,\"score\":15,\"qty\":5},{\"id\":52,\"score\":9,\"qty\":1},{\"id\":63,\"score\":8,\"qty\":1},{\"id\":78,\"score\":11,\"qty\":1},{\"id\":81,\"score\":7,\"qty\":4}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 243
+        },
+        "compact": {
+          "userPrompt": "Add the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":14,\"score\":15,\"qty\":5},{\"id\":52,\"score\":9,\"qty\":1},{\"id\":63,\"score\":8,\"qty\":1},{\"id\":78,\"score\":11,\"qty\":1},{\"id\":81,\"score\":7,\"qty\":4}]\nReturn only the requested JSON, without explanation.",
+          "prompt": "<|im_start|>system\nReturn only valid JSON for the requested structured-data task.<|im_end|>\n<|im_start|>user\nAdd the qty values of all records. Return a JSON object with the sole key \"sum\" and its integer sum.\nRecords: [{\"id\":14,\"score\":15,\"qty\":5},{\"id\":52,\"score\":9,\"qty\":1},{\"id\":63,\"score\":8,\"qty\":1},{\"id\":78,\"score\":11,\"qty\":1},{\"id\":81,\"score\":7,\"qty\":4}]\nReturn only the requested JSON, without explanation.<|im_end|>\n<|im_start|>assistant\n",
+          "promptTokens": 127
+        }
+      }
+    }
+  ]
+}

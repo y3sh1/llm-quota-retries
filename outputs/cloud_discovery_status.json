@@ -1,0 +1,18 @@
+[
+  {
+    "provider": "gemini",
+    "method": "GET",
+    "operation": "listModels",
+    "generationCalls": 0,
+    "automaticRetries": 0,
+    "httpStatus": 401
+  },
+  {
+    "provider": "gemini",
+    "method": "GET",
+    "operation": "listModels",
+    "generationCalls": 0,
+    "automaticRetries": 0,
+    "httpStatus": 200
+  }
+]

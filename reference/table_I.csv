@@ -1,0 +1,5 @@
+Policy,Retry budget,Lifetime cap,Quota forecast
+Jitter,None,None,None
+Budget,Shared 0.2,None,None
+Bulkhead,Shared 0.2,"2, all sends",None
+Coordinator,Shared 0.2,"2, all sends",Shared
